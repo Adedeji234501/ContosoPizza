@@ -1,0 +1,35 @@
+@ContosoPizza_HostAddress = http://localhost:5290
+
+GET {{ContosoPizza_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+GET {{ContosoPizza_HostAddress}}/pizza/
+Accept: application/json
+
+###
+POST {{ContosoPizza_HostAddress}}/pizza/
+Content-Type: application/json
+
+{ 
+    "name": "Margherita", 
+    "IsGlutenFree": true 
+}
+
+
+###
+PUT {{ContosoPizza_HostAddress}}/pizza/5
+Content-Type: application/json
+
+{
+    "id": 5,
+    "name": "Meat Lovers Delight",
+    "isGlutenFree": false
+}
+
+###
+GET {{ContosoPizza_HostAddress}}/pizza/3
+Accept: application/json
+
+###
+DELETE {{ContosoPizza_HostAddress}}/pizza/6
